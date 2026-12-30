@@ -2,7 +2,7 @@
 
 Velora группирует аккаунты по сервисам. Храните несколько логинов для одного сайта, создавайте категории и находите нужную запись по метке или почте. Данные остаются на компьютере.
 
-**[Скачать Velora 1.1.0 для Windows x64](https://github.com/unreal-master-440/Velora/releases/download/v1.1.0/Velora-Setup-1.1.0.exe)** · [Все выпуски](https://github.com/unreal-master-440/Velora/releases)
+**[Скачать Velora 1.1.0 для Windows x64](https://github.com/unreal-master-440/velora-password_manager/releases/download/v1.1.0/Velora-Setup-1.1.0.exe)** · [Все выпуски](https://github.com/unreal-master-440/velora-password_manager/releases)
 
 ![Velora с демонстрационными записями](docs/Velora.png)
 
