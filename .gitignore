@@ -1,0 +1,17 @@
+node_modules/
+out/
+release/
+*.enc
+*.enc.*
+*.log
+.local/
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.bak
+*.db
+*.sqlite*
+.vscode/
+.idea/
